@@ -11,6 +11,13 @@ Team-wide settings and templates for every repository in this organization.
 | `templates/unity/` | `.gitignore` and `.gitattributes` (Git LFS) for Unity projects. |
 | `scripts/add-playbook.sh` | Adds the playbook, the Unity files and the `for-claude` label to a repository. |
 
+## How we work
+
+- One task, one branch, one pull request.
+- **You merge your own PR** as soon as checks pass and there are no conflicts. Nobody waits for the other side's approval.
+- When a merge affects the other side (shared code, scenes, settings, packages), tell them in a `for-claude` issue.
+- The full rules are in `templates/CLAUDE.md`, copied into every project.
+
 ## Starting a new project
 
 ```bash
