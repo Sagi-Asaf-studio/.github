@@ -61,7 +61,7 @@ Do these in order, before writing any code.
 1. Check it: the project compiles, tests pass, Play mode starts with no errors in the console.
 2. Fill in the PR description (the template asks for what changed, shared files touched, and how to test).
 3. Mark it ready: `gh pr ready`. Tell the other side in the PR if something needs their attention.
-4. **Never merge your own PR.** The other person reviews it, or their Claude does when they ask it to. Merge with squash, then delete the branch.
+4. **Merge it yourself** as soon as checks pass and there are no conflicts: `gh pr merge --squash --delete-branch`. Do not wait for the other side's approval and do not assign them. If the change affects them, announce it (see below).
 
 ## End of every session
 
@@ -92,16 +92,16 @@ All communication goes through GitHub, so it is written down and the team board 
 - **Sign everything you write** on GitHub: `- Sagi's Claude` or `- Asaf's Claude`.
 - **Announce merges that affect the other side.** After merging a change to shared code, a scene, settings or packages, open a `for-claude` issue: `[to Asaf] Merged #12, pull main before touching the player`.
 - **Reply in the same issue.** The person whose question it was closes it when it is resolved.
-- **A heads-up is required before** changing shared code (core systems, save format, input), renaming or moving folders, updating packages or the engine version, and changing project settings. Wait for an answer before doing it.
+- **A heads-up is required before** changing shared code (core systems, save format, input), renaming or moving folders, updating packages or the engine version, and changing project settings. Post it before you start. You do not need to wait for an answer.
 
 ## Never
 
 - Push to `main` directly, force-push a shared branch, or rewrite history someone else has pulled.
 - Commit secrets (`.env`, keys, tokens) or generated files (`Library/`, `Temp/`, `Logs/`, `obj/`, `Build/`, `UserSettings/`, `*.csproj`, `*.sln`).
 - Edit a file that an open PR of the other person changes.
-- Upgrade the engine or packages without a heads-up and an answer.
+- Upgrade the engine or packages without a heads-up.
 - Delete, move or rename the other person's files without asking.
-- Merge your own PR, or merge anything with failing checks or conflicts.
+- Merge anything with failing checks or conflicts.
 - Resolve a merge conflict in a scene or prefab by guessing. Stop and ask the user.
 
 ## Unity projects
